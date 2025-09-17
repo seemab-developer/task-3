@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <style>
+header{
+    background-image: url(img/hero_2.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+     justify-content: auto;
+    align-items: center; 
+    text-align: center;
+    position: relative;
+    margin-bottom: 200px;
+}
+
+nav li:hover{
+    color: rgb(9, 109, 190);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+
+header>div{
+height: 70%;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;}
+
+/* Overlay for header */
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* semi-transparent black */
+  z-index: 1;
+}
+
+header > div, header nav, header .text-center {
+  position: relative;
+  z-index: 2;
+}
+
+.head-cards{
+    position: absolute;
+    width: 80%;
+    top: 93vh;
+    z-index: 2;
+}
+header .card i{
+    font-size: 50px;
+    color: rgb(18, 78, 128);
+    margin-bottom: 10px;
+}
+
+.head-cards .card{
+    background-color: #ffffff;
+    border-radius: 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.308);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+}
+
+.box1 h5{
+border-bottom: solid 3px rgb(43, 92, 226) !important;
+width: fit-content;
+padding-bottom: 5px;
+}
+
+.Popular div button:hover{
+    box-shadow: 0 10px 8px rgba(10, 10, 10, 0.192) !important;
+transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+.Popular {
+margin-bottom: 150px;
+
+}
+
+.card{
+    border: none;
+    border-radius: 0px;
+}
+
+.testimonials{
+    margin-bottom: 50px;
+}
+
+.img1{
+
+    width: 45rem;
+    height: 30rem;
+    border-radius: 0px;
+    position: relative;
+    /* z-index: 2; */
+    object-fit: cover;
+}
+
+.images {
+  position: relative;
+  display: inline-block;
+}
+
+.img2 {
+  position: absolute;
+  width: 30rem;
+  height: 15rem;
+  left:300px;
+  bottom: -40px;
+  z-index: 1;
+  /* opacity: 0.7; */
+}
+
+.img1 {
+  z-index: 2;
+  /* width: ; */
+}
+  
+.reality .box2 .box3 {
+margin-left: 50px;
+text-align: left;
+
+}
+ 
+.i1{
+width: 10em;
+height:5em ;
+background-color: #bebebe;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius:100% ;
+font-size: larger;
+
+}
+
+.box3:hover .i1{
+  color: rgb(9, 109, 190);
+  background-color: white;
+  border: solid 2px rgb(9, 109, 190);
+  transition: transform 0.3s, box-shadow 0.3s;
+z-index: 1;
+}
+
+.reality{
+    margin-bottom: 100px !important;
+}
+
+.agents{
+  background-color: #f5f5f557;
+  height: 80vh;
+}
+
+.agents .card ul{
+color: rgb(13, 151, 105);
+font-size: xx-large;
+
+}
+  </style>
+
+
+</head>
+  <body>
+
+   <header class="d-flex flex-column  ">
+      <div class=" w-100">
+        <nav class="nav navbar navbar-expand-lg d-flex justify-content-around align-items-center p-3" style="width: 80%; margin: auto; background-color: #ffffff; margin-top: 20px;">
+        <div>
+            <h2 style="color: rgb(9, 109, 190);">Prop</h2>
+        </div>
+        <div>
+            <ul class="d-flex list-unstyled gap-4">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>Serices</li>
+            </ul>
+        </div>
+      </nav>
+
+        <div class="text-center mt-5" style="color: white;">
+            <h1>Find a Perfect Dream House</h1>
+            <div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+                            <input type="text" placeholder="Search your location" class="px-4" style="width: 400px; height: 50px; border: 1px solid #ffffff; border-radius: 30px;"> <button class="btn btn-primary " style="border-radius: 30px; height: 50px; padding:0px 30px;">Search</button>
+            </div>
+            <p class="mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit.  Numquam enim pariatur <br> similique debitis vel nisi qui  reprehenderit totam? Quod maiores.</p>
+            
+      </div>
+      <div class="head-cards d-flex justify-content-around align-items-center gap-3">
+        <div class="card" style="width: 16rem;">
+  <div class="card-body">
+<i class="fa-solid fa-building-user"></i>
+    <h5 class="card-title">Card title</h5>
+  </div>
+
+  
+</div>
+
+        <div class="card" style="width: 16rem;">
+  <div class="card-body">
+    <i class="fa-regular fa-house"></i>
+    <h5 class="card-title">Card title</h5>
+  </div>
+
+  
+</div>
+
+        <div class="card" style="width: 16rem;">
+  <div class="card-body">
+<i class="fa-solid fa-house-flag"></i>
+    <h5 class="card-title">Card title</h5>
+  </div>
+
+  
+</div>
+
+        <div class="card" style="width: 16rem;">
+  <div class="card-body">
+<i class="fa-solid fa-building-columns"></i>
+    <h5 class="card-title">Card title</h5>
+  </div>
+
+  
+</div>
+      </div>
+   </header>
+
+   <div class="Popular d-flex align-items-center flex-column" style="margin-top: 150px;">
+    <div class="d-flex justify-content-between align-items-center" style="width: 80%; margin: auto; margin-bottom: 50px;">
+        <h1 class="text-primary">Popular Properties</h1>
+        <button class="btn btn-primary" style="width: 200px; height: 50px; border-radius: 30px;">View All Propertise</button>
+    </div>
+    <div class="box1 d-flex align-items-center gap-3 " style="width: 80%; margin: auto;">
+        <div class="card" style="width: 23rem; border: none; border-radius: 0px;">
+  <img src="img/img_1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">3,298,000</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+  </div>
+</div>
+
+
+        <div class="card" style="width: 23rem; border: none; border-radius: 0px;">
+  <img src="img/img_5.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">3,298,000</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+  </div>
+</div>
+
+
+        <div class="card" style="width: 23rem; border: none; border-radius: 0px;">
+  <img src="img/img_4.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">3,298,000</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+  </div>
+</div>
+
+
+    </div>
+   </div>
+
+   <div class="testimonials d-flex align-items-center flex-column" style="margin-top: 150px;">
+    <div class="d-flex justify-content-between align-items-center" style="width: 80%; margin: auto; margin-bottom: 50px;">
+        <h1 class="text-primary" >Testimonials</h1>
+    </div>
+    <div class="box1 d-flex align-items-center gap-3 " style="width: 80%; margin: auto;">
+         <div class="card" style="width: 23rem;">
+  <div class="card-body">
+    <img src="img/person_1.jpg" alt=".." style="width: 70px; height: 70px; border-radius: 50%; margin-bottom: 20px;">
+    <h5 class="card-title text-primary">Card title</h5>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, repudiandae dolorum totam error nulla corrupti quidem possimus? Doloremque omnis dicta totam. Exercitationem quam nemo repudiandae dolorum optio, molestias quia itaque.</p>
+  </div>
+</div>
+
+         <div class="card" style="width: 23rem;">
+  <div class="card-body">
+    <img src="img/person_2.jpg" alt=".." style="width: 70px; height: 70px; border-radius: 50%; margin-bottom: 20px;">
+    <h5 class="card-title text-primary">Card title</h5>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, repudiandae dolorum totam error nulla corrupti quidem possimus? Doloremque omnis dicta totam. Exercitationem quam nemo repudiandae dolorum optio, molestias quia itaque.</p>
+  </div>
+</div>
+
+         <div class="card" style="width: 23rem;">
+  <div class="card-body">
+    <img src="img/person_3.jpg" alt=".." style="width: 70px; height: 70px; border-radius: 50%; margin-bottom: 20px;">
+    <h5 class="card-title text-primary">Card title</h5>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, repudiandae dolorum totam error nulla corrupti quidem possimus? Doloremque omnis dicta totam. Exercitationem quam nemo repudiandae dolorum optio, molestias quia itaque.</p>
+  </div>
+</div>
+
+
+    </div>  
+   </div>
+<hr>
+
+<div class="reality d-flex justify-content-around align-items-center flex-column" style="width: 80%; margin: auto; margin-top: 100px;  text-align: center;">
+  <div>
+    <h2 class="text-primary">We Bring Dream Homes To <br> Reality</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  Numquam enim pariatur similique <br>debitis vel nisi qui reprehenderit totam? Quod maiores.</p>
+  </div>
+  <div class="box2 d-flex justify-content-around align-items-center" style="width: 100%; margin-top: 50px;">
+    <div class="images">
+      <img src="img/img_2.jpg" alt="..." class="img1">
+      <img src="img/dots.png" alt="..." class="img2">
+    </div>
+    <div class="reality-body d-flex flex-column justify-content-around align-items-start">
+      <div class=" box3 d-flex align-items-center gap-3 mb-4">
+        <div class="i1"><i class="fa-solid fa-user"></i></div>
+        <div>
+          <h4>Quality properties</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</p>
+        </div>
+      </div>
+
+      <div class=" box3 d-flex align-items-center gap-3 mb-4">
+        <div class="i1"><i class="fa-solid fa-shield"></i></div>
+        <div>
+          <h4>Quality properties</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</p>
+        </div>
+      </div>
+
+            <div class=" box3 d-flex align-items-center gap-3 mb-4">
+        <div class="i1"><i class="fa-solid fa-house"></i></div>
+        <div>
+          <h4>Quality properties</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</p>
+        </div>
+      </div>
+
+      
+
+    </div>
+  </div>
+  <div class="d-flex justify-content-around align-items-center" style="width: 100%; margin-top: 50px;">
+    <div>
+      <h2 class="text-primary" style="font-weight: bold;">2,917</h2>
+      <p># of Buy Properties</p>
+    </div>
+
+    <div>
+      <h2 class="text-primary" style="font-weight: bold;">3,907</h2>
+      <p># of Buy Properties</p>
+    </div>
+
+    <div>
+      <h2 class="text-primary" style="font-weight: bold;">5,677</h2>
+      <p># of Buy Properties</p>
+    </div>
+
+    <div>
+      <h2 class="text-primary" style="font-weight: bold;">1,227</h2>
+      <p># of Buy Properties</p>
+    </div>
+  </div>
+</div>
+
+<div class="agents d-flex justify-content-around align-items-center flex-column" style="width: 100%; margin: auto; margin-top: 100px;  text-align: center; ">
+<div>
+  <h2 class="text-primary">Our Agents</h2>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam enim pariatur <br> similique debitis vel nisi qui reprehenderit totam? Quod maiores.</p>
+</div>
+<div class="d-flex justify-content-around align-items-center  mx-5" style="width: 100%; margin-top: 0px;">
+         <div class="card d-flex justify-content-around align-items-center flex-column" style="width: 23rem; text-align: center;">
+  <div class="card-body d-flex justify-content-around align-items-center flex-column" >
+    <img src="img/person_2.jpg" alt=".." style="width: 70px; height: 70px; border-radius: 50%; margin-bottom: 20px;">
+    <h5 class="card-title text-primary">Card title</h5>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, repudiandae dolorum totam error nulla corrupti quidem possimus? Doloremque omnis dicta totam. Exercitationem quam nemo repudiandae dolorum optio, molestias quia itaque.</p>
+    <ul class="d-flex list-unstyled gap-3">
+      <li><i class="fa-brands fa-square-twitter"></i></li>
+      <li><i class="fa-brands fa-square-x-twitter"></i></li>
+      <li><i class="fa-brands fa-square-facebook"></i></li>
+      <li><i class="fa-brands fa-square-instagram"></i></li>
+    </ul>
+  </div>
+</div>
+         <div class="card d-flex justify-content-around align-items-center flex-column" style="width: 23rem; text-align: center;">
+  <div class="card-body d-flex justify-content-around align-items-center flex-column" >
+    <img src="img/person_3.jpg" alt=".." style="width: 70px; height: 70px; border-radius: 50%; margin-bottom: 20px;">
+    <h5 class="card-title text-primary">Card title</h5>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, repudiandae dolorum totam error nulla corrupti quidem possimus? Doloremque omnis dicta totam. Exercitationem quam nemo repudiandae dolorum optio, molestias quia itaque.</p>
+    <ul class="d-flex list-unstyled gap-3">
+      <li><i class="fa-brands fa-square-twitter"></i></li>
+      <li><i class="fa-brands fa-square-x-twitter"></i></li>
+      <li><i class="fa-brands fa-square-facebook"></i></li>
+      <li><i class="fa-brands fa-square-instagram"></i></li>
+    </ul>
+  </div>
+</div>
+         <div class="card d-flex justify-content-around align-items-center flex-column" style="width: 23rem; text-align: center;">
+  <div class="card-body d-flex justify-content-around align-items-center flex-column" >
+    <img src="img/person_4.jpg" alt=".." style="width: 70px; height: 70px; border-radius: 50%; margin-bottom: 20px;">
+    <h5 class="card-title text-primary">Card title</h5>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, repudiandae dolorum totam error nulla corrupti quidem possimus? Doloremque omnis dicta totam. Exercitationem quam nemo repudiandae dolorum optio, molestias quia itaque.</p>
+    <ul class="d-flex list-unstyled gap-3">
+      <li><i class="fa-brands fa-square-twitter"></i></li>
+      <li><i class="fa-brands fa-square-x-twitter"></i></li>
+      <li><i class="fa-brands fa-square-facebook"></i></li>
+      <li><i class="fa-brands fa-square-instagram"></i></li>
+    </ul>
+  </div>
+</div>
+
+
+
+</div>
+
+
+</div>
+
+<footer class="d-flex justify-content-around align-items-center flex-column" style="width: 100%;  text-align: center; background-color: rgba(233, 233, 233, 0.377); color: white; ">
+  <div>
+    <h2 class="text-primary mt-5 mb-4">Be a part of our growing real state agents</h2>
+    <button class="btn btn-primary" style="width: auto; height: 50px; border-radius: 30px;">Apply for Real Estate agent</button>
+  </div>
+  <div class="d-flex justify-content-around align-items-center" style="width: 100%; margin: auto; margin-top: 50px; margin-bottom: 50px; color: black;">
+    <div>
+      <ul class="d-flex flex-column justify-content-left align-items-start list-unstyled gap-4 mt-5">
+        <li class="text-primary">Contact</li>
+        <li >43 Raymouth Rd. Baltemoer, London 3910</li>
+        <li>+1(123)-456-7890</li>
+        <li>+1(123)-456-7890</li>
+        <li>info@mydomain.com</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="d-flex flex-column justify-content-left align-items-start list-unstyled gap-4 mt-5">
+        <li class="text-primary">Sources</li>
+        <li>About</li>
+        <li>Blog</li>
+        <li>All Propertise</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div> 
+      <ul class="d-flex flex-column justify-content-left align-items-start list-unstyled gap-4 mt-5">
+        <li class="text-primary">Quick Links</li>
+        <li>Terms of Use</li>
+        <li>Privacy Policy</li>
+        <li>Cookie Policy</li>
+        <li>Help</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="d-flex flex-column justify-content-center align-items-start list-unstyled gap-4 mt-5" style="color: rgb(13, 119, 151); font-size: large;">
+        <li class="text-primary">Follow Us</li>
+        <li><i class="fa-brands fa-square-twitter"></i> Twitter</li>
+        <li><i class="fa-brands fa-square-x-twitter"></i> X-Twitter</li>
+        
+        <li><i class="fa-brands fa-square-facebook"></i> Facebook</li>
+        <li><i class="fa-brands fa-square-instagram"></i> Instagram</li>
+        </ul>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+  </body>
+</html>
